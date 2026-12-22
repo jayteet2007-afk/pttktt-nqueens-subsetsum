@@ -7,7 +7,7 @@ Kho lưu trữ mã nguồn, bộ dữ liệu kiểm thử và kết quả thực
 | Thư mục | Nội dung | Hướng dẫn chi tiết |
 | :--- | :--- | :--- |
 | `01_NQuanHau/` | Mã nguồn (`tao_du_lieu.cpp`, `chay_thuc_nghiem.cpp`, `tao_bang_tong_hop.py`, `ve_nquan_hau.py`), bộ test `tests/` và kết quả trong `result/` | [Đọc `README_nquanhau.txt`](./01_NQuanHau/README_nquanhau.txt) |
-| `02_TongTapCon/` | Mã nguồn (`sinh_test.cpp`, `quay_lui_mitm.cpp`, `ve_do_thi.cpp`), bộ test `data/tests_qlm/` và kết quả trong `result/` | [Đọc `README_tong_tap_con_QL_MITM.md`](./02_TongTapCon/README_tong_tap_con_QL_MITM.md) |
+| `02_TongTapCon/` | Mã nguồn (`sinh_test.cpp`, `quay_lui_mitm.cpp`, `ve_do_thi.cpp`), bộ test `tests_qlm/` và kết quả trong `result/` | [Đọc `README_tong_tap_con_QL_MITM.md`](./02_TongTapCon/README_tong_tap_con_QL_MITM.md) |
 | `bieu_do_chung/` | Script `ve_so_sanh_chung.py` và 2 biểu đồ PNG so sánh tổng hợp | Xem lệnh chạy ở Mục 3 |
 
 ## 2. Môi trường thực nghiệm tham chiếu
@@ -36,7 +36,7 @@ python ve_nquan_hau.py --csv ketqua_thuc_nghiem.csv --out result --cpu "AMD Ryze
 cd ..\02_TongTapCon
 g++ -O2 -std=c++17 quay_lui_mitm.cpp -o quay_lui_mitm.exe
 g++ -O2 -std=c++17 ve_do_thi.cpp -o ve_do_thi.exe
-.\quay_lui_mitm.exe bench data\tests_qlm\danh_sach.txt result\ketqua_qlm.csv
+.\quay_lui_mitm.exe bench tests_qlm\danh_sach.txt result\ketqua_qlm.csv
 cd result
 ..\ve_do_thi.exe ketqua_qlm.csv
 ```
