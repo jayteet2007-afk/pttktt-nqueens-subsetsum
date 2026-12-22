@@ -1,0 +1,221 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='1580.0' height='460.0' viewBox='0 0 1580.0 460.0' font-family='DejaVu Sans, Arial, sans-serif'>
+<rect width='100%' height='100%' fill='white'/>
+<text x='790.0' y='16' text-anchor='middle' font-size='14' font-weight='bold'>Serie A: tang n (g++ -O2, du lieu: ketqua_qlm.csv)</text>
+<g transform='translate(10,24)'>
+<text x='260.0' y='18.0' text-anchor='middle' font-size='13' font-weight='bold'>(a) Thoi gian</text>
+<line x1='62.0' y1='260.0' x2='506.0' y2='260.0' stroke='#ddd'/>
+<text x='56.0' y='264.0' text-anchor='end' font-size='10'>1e-5</text>
+<line x1='62.0' y1='218.2' x2='506.0' y2='218.2' stroke='#ddd'/>
+<text x='56.0' y='222.2' text-anchor='end' font-size='10'>1e-3</text>
+<line x1='62.0' y1='176.4' x2='506.0' y2='176.4' stroke='#ddd'/>
+<text x='56.0' y='180.4' text-anchor='end' font-size='10'>1e-1</text>
+<line x1='62.0' y1='134.5' x2='506.0' y2='134.5' stroke='#ddd'/>
+<text x='56.0' y='138.5' text-anchor='end' font-size='10'>1e1</text>
+<line x1='62.0' y1='92.7' x2='506.0' y2='92.7' stroke='#ddd'/>
+<text x='56.0' y='96.7' text-anchor='end' font-size='10'>1e3</text>
+<line x1='62.0' y1='50.9' x2='506.0' y2='50.9' stroke='#ddd'/>
+<text x='56.0' y='54.9' text-anchor='end' font-size='10'>1e5</text>
+<line x1='88.1' y1='260.0' x2='88.1' y2='264.0' stroke='#333'/>
+<text x='88.1' y='276.0' text-anchor='middle' font-size='10'>10</text>
+<line x1='153.4' y1='260.0' x2='153.4' y2='264.0' stroke='#333'/>
+<text x='153.4' y='276.0' text-anchor='middle' font-size='10'>15</text>
+<line x1='218.7' y1='260.0' x2='218.7' y2='264.0' stroke='#333'/>
+<text x='218.7' y='276.0' text-anchor='middle' font-size='10'>20</text>
+<line x1='284.0' y1='260.0' x2='284.0' y2='264.0' stroke='#333'/>
+<text x='284.0' y='276.0' text-anchor='middle' font-size='10'>25</text>
+<line x1='349.3' y1='260.0' x2='349.3' y2='264.0' stroke='#333'/>
+<text x='349.3' y='276.0' text-anchor='middle' font-size='10'>30</text>
+<line x1='414.6' y1='260.0' x2='414.6' y2='264.0' stroke='#333'/>
+<text x='414.6' y='276.0' text-anchor='middle' font-size='10'>35</text>
+<line x1='479.9' y1='260.0' x2='479.9' y2='264.0' stroke='#333'/>
+<text x='479.9' y='276.0' text-anchor='middle' font-size='10'>40</text>
+<rect x='62.0' y='30.0' width='444.0' height='230.0' fill='none' stroke='#333'/>
+<text x='284.0' y='294.0' text-anchor='middle' font-size='11'>n</text>
+<text transform='translate(12.0,145.0) rotate(-90)' text-anchor='middle' font-size='11'>thoi gian (ms)</text>
+<polyline points='88.1,231.7 140.4,215.8 192.6,195.3 244.8,164.8 297.1,141.9 349.3,121.3 401.5,96.3 453.8,75.1 ' fill='none' stroke='#c0392b' stroke-width='1.4'/>
+<circle cx='88.1' cy='231.7' r='3.5' fill='#c0392b'/>
+<circle cx='140.4' cy='215.8' r='3.5' fill='#c0392b'/>
+<circle cx='192.6' cy='195.3' r='3.5' fill='#c0392b'/>
+<circle cx='244.8' cy='164.8' r='3.5' fill='#c0392b'/>
+<circle cx='297.1' cy='141.9' r='3.5' fill='#c0392b'/>
+<circle cx='349.3' cy='121.3' r='3.5' fill='#c0392b'/>
+<circle cx='401.5' cy='96.3' r='3.5' fill='#c0392b'/>
+<circle cx='453.8' cy='75.1' r='3.5' fill='#c0392b'/>
+<polyline points='88.1,230.6 140.4,214.9 192.6,191.8 244.8,166.8 297.1,145.9 349.3,123.5 401.5,100.0 453.8,74.2 ' fill='none' stroke='#c0392b' stroke-width='1.4'/>
+<rect x='84.6' y='227.1' width='7' height='7' fill='white' stroke='#c0392b' stroke-width='1.4'/>
+<rect x='136.9' y='211.4' width='7' height='7' fill='white' stroke='#c0392b' stroke-width='1.4'/>
+<rect x='189.1' y='188.3' width='7' height='7' fill='white' stroke='#c0392b' stroke-width='1.4'/>
+<rect x='241.3' y='163.3' width='7' height='7' fill='white' stroke='#c0392b' stroke-width='1.4'/>
+<rect x='293.6' y='142.4' width='7' height='7' fill='white' stroke='#c0392b' stroke-width='1.4'/>
+<rect x='345.8' y='120.0' width='7' height='7' fill='white' stroke='#c0392b' stroke-width='1.4'/>
+<rect x='398.0' y='96.5' width='7' height='7' fill='white' stroke='#c0392b' stroke-width='1.4'/>
+<rect x='450.3' y='70.7' width='7' height='7' fill='white' stroke='#c0392b' stroke-width='1.4'/>
+<polyline points='88.1,218.7 140.4,212.6 192.6,204.2 244.8,187.2 297.1,168.7 349.3,154.6 401.5,142.6 453.8,133.6 479.9,129.1 ' fill='none' stroke='#1f6fb2' stroke-width='1.4'/>
+<circle cx='88.1' cy='218.7' r='3.5' fill='#1f6fb2'/>
+<circle cx='140.4' cy='212.6' r='3.5' fill='#1f6fb2'/>
+<circle cx='192.6' cy='204.2' r='3.5' fill='#1f6fb2'/>
+<circle cx='244.8' cy='187.2' r='3.5' fill='#1f6fb2'/>
+<circle cx='297.1' cy='168.7' r='3.5' fill='#1f6fb2'/>
+<circle cx='349.3' cy='154.6' r='3.5' fill='#1f6fb2'/>
+<circle cx='401.5' cy='142.6' r='3.5' fill='#1f6fb2'/>
+<circle cx='453.8' cy='133.6' r='3.5' fill='#1f6fb2'/>
+<circle cx='479.9' cy='129.1' r='3.5' fill='#1f6fb2'/>
+<polyline points='88.1,218.8 140.4,213.2 192.6,204.4 244.8,192.5 297.1,173.5 349.3,160.3 401.5,147.7 453.8,136.9 479.9,131.9 ' fill='none' stroke='#1f6fb2' stroke-width='1.4'/>
+<rect x='84.6' y='215.3' width='7' height='7' fill='white' stroke='#1f6fb2' stroke-width='1.4'/>
+<rect x='136.9' y='209.7' width='7' height='7' fill='white' stroke='#1f6fb2' stroke-width='1.4'/>
+<rect x='189.1' y='200.9' width='7' height='7' fill='white' stroke='#1f6fb2' stroke-width='1.4'/>
+<rect x='241.3' y='189.0' width='7' height='7' fill='white' stroke='#1f6fb2' stroke-width='1.4'/>
+<rect x='293.6' y='170.0' width='7' height='7' fill='white' stroke='#1f6fb2' stroke-width='1.4'/>
+<rect x='345.8' y='156.8' width='7' height='7' fill='white' stroke='#1f6fb2' stroke-width='1.4'/>
+<rect x='398.0' y='144.2' width='7' height='7' fill='white' stroke='#1f6fb2' stroke-width='1.4'/>
+<rect x='450.3' y='133.4' width='7' height='7' fill='white' stroke='#1f6fb2' stroke-width='1.4'/>
+<rect x='476.4' y='128.4' width='7' height='7' fill='white' stroke='#1f6fb2' stroke-width='1.4'/>
+<polyline points='88.1,180.8 140.4,175.1 192.6,169.8 244.8,165.6 297.1,162.2 349.3,159.8 401.5,157.6 453.8,155.6 479.9,154.1 ' fill='none' stroke='#27ae60' stroke-width='1.4'/>
+<circle cx='88.1' cy='180.8' r='3.5' fill='#27ae60'/>
+<circle cx='140.4' cy='175.1' r='3.5' fill='#27ae60'/>
+<circle cx='192.6' cy='169.8' r='3.5' fill='#27ae60'/>
+<circle cx='244.8' cy='165.6' r='3.5' fill='#27ae60'/>
+<circle cx='297.1' cy='162.2' r='3.5' fill='#27ae60'/>
+<circle cx='349.3' cy='159.8' r='3.5' fill='#27ae60'/>
+<circle cx='401.5' cy='157.6' r='3.5' fill='#27ae60'/>
+<circle cx='453.8' cy='155.6' r='3.5' fill='#27ae60'/>
+<circle cx='479.9' cy='154.1' r='3.5' fill='#27ae60'/>
+<polyline points='88.1,248.0 101.2,241.7 114.2,235.4 127.3,229.1 140.4,222.8 153.4,216.5 166.5,210.2 179.5,203.9 192.6,197.6 205.6,191.3 218.7,185.0 231.8,178.7 244.8,172.4 257.9,166.1 270.9,159.8 284.0,153.6 297.1,147.3 310.1,141.0 323.2,134.7 336.2,128.4 349.3,122.1 362.4,115.8 375.4,109.5 388.5,103.2 401.5,96.9 414.6,90.6 427.6,84.3 440.7,78.0 453.8,71.7 466.8,65.4 479.9,59.1 ' fill='none' stroke='#7f8c8d' stroke-width='1.3' stroke-dasharray='6,4'/>
+<polyline points='88.1,220.8 101.2,217.7 114.2,214.5 127.3,211.4 140.4,208.2 153.4,205.1 166.5,201.9 179.5,198.8 192.6,195.6 205.6,192.5 218.7,189.4 231.8,186.2 244.8,183.1 257.9,179.9 270.9,176.8 284.0,173.6 297.1,170.5 310.1,167.3 323.2,164.2 336.2,161.0 349.3,157.9 362.4,154.7 375.4,151.6 388.5,148.4 401.5,145.3 414.6,142.1 427.6,139.0 440.7,135.9 453.8,132.7 466.8,129.6 479.9,126.4 ' fill='none' stroke='#34495e' stroke-width='1.3' stroke-dasharray='2,3'/>
+<line x1='62.0' y1='304.0' x2='88.0' y2='304.0' stroke='#c0392b' stroke-width='1.6'/>
+<circle cx='75.0' cy='304.0' r='3.5' fill='#c0392b'/>
+<text x='94.0' y='308.0' font-size='10.5'>Quay lui cat nhanh (ngau nhien)</text>
+<line x1='62.0' y1='319.0' x2='88.0' y2='319.0' stroke='#c0392b' stroke-width='1.6'/>
+<rect x='71.5' y='315.5' width='7' height='7' fill='white' stroke='#c0392b'/>
+<text x='94.0' y='323.0' font-size='10.5'>Quay lui cat nhanh (xau nhat)</text>
+<line x1='62.0' y1='334.0' x2='88.0' y2='334.0' stroke='#1f6fb2' stroke-width='1.6'/>
+<circle cx='75.0' cy='334.0' r='3.5' fill='#1f6fb2'/>
+<text x='94.0' y='338.0' font-size='10.5'>Meet-in-the-middle (ngau nhien)</text>
+<line x1='62.0' y1='349.0' x2='88.0' y2='349.0' stroke='#1f6fb2' stroke-width='1.6'/>
+<rect x='71.5' y='345.5' width='7' height='7' fill='white' stroke='#1f6fb2'/>
+<text x='94.0' y='353.0' font-size='10.5'>Meet-in-the-middle (xau nhat)</text>
+<line x1='62.0' y1='364.0' x2='88.0' y2='364.0' stroke='#27ae60' stroke-width='1.6'/>
+<circle cx='75.0' cy='364.0' r='3.5' fill='#27ae60'/>
+<text x='94.0' y='368.0' font-size='10.5'>Quy hoach dong (ngau nhien)</text>
+<line x1='62.0' y1='379.0' x2='88.0' y2='379.0' stroke='#7f8c8d' stroke-width='1.6' stroke-dasharray='6,4'/>
+<text x='94.0' y='383.0' font-size='10.5'>ly thuyet c*2^n</text>
+<line x1='62.0' y1='394.0' x2='88.0' y2='394.0' stroke='#34495e' stroke-width='1.6' stroke-dasharray='2,3'/>
+<text x='94.0' y='398.0' font-size='10.5'>ly thuyet c*2^(n/2)</text>
+<text x='780.0' y='18.0' text-anchor='middle' font-size='13' font-weight='bold'>(b) So nut cua quay lui</text>
+<line x1='582.0' y1='260.0' x2='1026.0' y2='260.0' stroke='#ddd'/>
+<text x='576.0' y='264.0' text-anchor='end' font-size='10'>1e2</text>
+<line x1='582.0' y1='218.2' x2='1026.0' y2='218.2' stroke='#ddd'/>
+<text x='576.0' y='222.2' text-anchor='end' font-size='10'>1e4</text>
+<line x1='582.0' y1='176.4' x2='1026.0' y2='176.4' stroke='#ddd'/>
+<text x='576.0' y='180.4' text-anchor='end' font-size='10'>1e6</text>
+<line x1='582.0' y1='134.5' x2='1026.0' y2='134.5' stroke='#ddd'/>
+<text x='576.0' y='138.5' text-anchor='end' font-size='10'>1e8</text>
+<line x1='582.0' y1='92.7' x2='1026.0' y2='92.7' stroke='#ddd'/>
+<text x='576.0' y='96.7' text-anchor='end' font-size='10'>1e10</text>
+<line x1='582.0' y1='50.9' x2='1026.0' y2='50.9' stroke='#ddd'/>
+<text x='576.0' y='54.9' text-anchor='end' font-size='10'>1e12</text>
+<line x1='608.1' y1='260.0' x2='608.1' y2='264.0' stroke='#333'/>
+<text x='608.1' y='276.0' text-anchor='middle' font-size='10'>10</text>
+<line x1='673.4' y1='260.0' x2='673.4' y2='264.0' stroke='#333'/>
+<text x='673.4' y='276.0' text-anchor='middle' font-size='10'>15</text>
+<line x1='738.7' y1='260.0' x2='738.7' y2='264.0' stroke='#333'/>
+<text x='738.7' y='276.0' text-anchor='middle' font-size='10'>20</text>
+<line x1='804.0' y1='260.0' x2='804.0' y2='264.0' stroke='#333'/>
+<text x='804.0' y='276.0' text-anchor='middle' font-size='10'>25</text>
+<line x1='869.3' y1='260.0' x2='869.3' y2='264.0' stroke='#333'/>
+<text x='869.3' y='276.0' text-anchor='middle' font-size='10'>30</text>
+<line x1='934.6' y1='260.0' x2='934.6' y2='264.0' stroke='#333'/>
+<text x='934.6' y='276.0' text-anchor='middle' font-size='10'>35</text>
+<line x1='999.9' y1='260.0' x2='999.9' y2='264.0' stroke='#333'/>
+<text x='999.9' y='276.0' text-anchor='middle' font-size='10'>40</text>
+<rect x='582.0' y='30.0' width='444.0' height='230.0' fill='none' stroke='#333'/>
+<text x='804.0' y='294.0' text-anchor='middle' font-size='11'>n</text>
+<text transform='translate(532.0,145.0) rotate(-90)' text-anchor='middle' font-size='11'>so nut</text>
+<polyline points='608.1,250.6 660.4,229.6 712.6,210.3 764.8,184.1 817.1,159.3 869.3,137.6 921.5,112.3 973.8,94.0 ' fill='none' stroke='#c0392b' stroke-width='1.4'/>
+<circle cx='608.1' cy='250.6' r='3.5' fill='#c0392b'/>
+<circle cx='660.4' cy='229.6' r='3.5' fill='#c0392b'/>
+<circle cx='712.6' cy='210.3' r='3.5' fill='#c0392b'/>
+<circle cx='764.8' cy='184.1' r='3.5' fill='#c0392b'/>
+<circle cx='817.1' cy='159.3' r='3.5' fill='#c0392b'/>
+<circle cx='869.3' cy='137.6' r='3.5' fill='#c0392b'/>
+<circle cx='921.5' cy='112.3' r='3.5' fill='#c0392b'/>
+<circle cx='973.8' cy='94.0' r='3.5' fill='#c0392b'/>
+<polyline points='608.1,249.8 660.4,228.9 712.6,206.8 764.8,184.2 817.1,161.2 869.3,137.9 921.5,114.4 973.8,90.7 ' fill='none' stroke='#c0392b' stroke-width='1.4'/>
+<rect x='604.6' y='246.3' width='7' height='7' fill='white' stroke='#c0392b' stroke-width='1.4'/>
+<rect x='656.9' y='225.4' width='7' height='7' fill='white' stroke='#c0392b' stroke-width='1.4'/>
+<rect x='709.1' y='203.3' width='7' height='7' fill='white' stroke='#c0392b' stroke-width='1.4'/>
+<rect x='761.3' y='180.7' width='7' height='7' fill='white' stroke='#c0392b' stroke-width='1.4'/>
+<rect x='813.6' y='157.7' width='7' height='7' fill='white' stroke='#c0392b' stroke-width='1.4'/>
+<rect x='865.8' y='134.4' width='7' height='7' fill='white' stroke='#c0392b' stroke-width='1.4'/>
+<rect x='918.0' y='110.9' width='7' height='7' fill='white' stroke='#c0392b' stroke-width='1.4'/>
+<rect x='970.3' y='87.2' width='7' height='7' fill='white' stroke='#c0392b' stroke-width='1.4'/>
+<polyline points='608.1,232.6 621.2,226.3 634.2,220.0 647.3,213.7 660.4,207.4 673.4,201.1 686.5,194.8 699.5,188.5 712.6,182.2 725.6,175.9 738.7,169.6 751.8,163.3 764.8,157.1 777.9,150.8 790.9,144.5 804.0,138.2 817.1,131.9 830.1,125.6 843.2,119.3 856.2,113.0 869.3,106.7 882.4,100.4 895.4,94.1 908.5,87.8 921.5,81.5 934.6,75.2 947.6,68.9 960.7,62.6 973.8,56.3 986.8,50.0 999.9,43.8 ' fill='none' stroke='#7f8c8d' stroke-width='1.3' stroke-dasharray='6,4'/>
+<line x1='582.0' y1='304.0' x2='608.0' y2='304.0' stroke='#c0392b' stroke-width='1.6'/>
+<circle cx='595.0' cy='304.0' r='3.5' fill='#c0392b'/>
+<text x='614.0' y='308.0' font-size='10.5'>so nut quay lui (ngau nhien)</text>
+<line x1='582.0' y1='319.0' x2='608.0' y2='319.0' stroke='#c0392b' stroke-width='1.6'/>
+<rect x='591.5' y='315.5' width='7' height='7' fill='white' stroke='#c0392b'/>
+<text x='614.0' y='323.0' font-size='10.5'>so nut quay lui (xau nhat)</text>
+<line x1='582.0' y1='334.0' x2='608.0' y2='334.0' stroke='#7f8c8d' stroke-width='1.6' stroke-dasharray='6,4'/>
+<text x='614.0' y='338.0' font-size='10.5'>cay day du 2^(n+1)-1</text>
+<text x='1300.0' y='18.0' text-anchor='middle' font-size='13' font-weight='bold'>(c) So phep cua meet-in-the-middle</text>
+<line x1='1102.0' y1='260.0' x2='1546.0' y2='260.0' stroke='#ddd'/>
+<text x='1096.0' y='264.0' text-anchor='end' font-size='10'>1e2</text>
+<line x1='1102.0' y1='214.0' x2='1546.0' y2='214.0' stroke='#ddd'/>
+<text x='1096.0' y='218.0' text-anchor='end' font-size='10'>1e3</text>
+<line x1='1102.0' y1='168.0' x2='1546.0' y2='168.0' stroke='#ddd'/>
+<text x='1096.0' y='172.0' text-anchor='end' font-size='10'>1e4</text>
+<line x1='1102.0' y1='122.0' x2='1546.0' y2='122.0' stroke='#ddd'/>
+<text x='1096.0' y='126.0' text-anchor='end' font-size='10'>1e5</text>
+<line x1='1102.0' y1='76.0' x2='1546.0' y2='76.0' stroke='#ddd'/>
+<text x='1096.0' y='80.0' text-anchor='end' font-size='10'>1e6</text>
+<line x1='1102.0' y1='30.0' x2='1546.0' y2='30.0' stroke='#ddd'/>
+<text x='1096.0' y='34.0' text-anchor='end' font-size='10'>1e7</text>
+<line x1='1128.1' y1='260.0' x2='1128.1' y2='264.0' stroke='#333'/>
+<text x='1128.1' y='276.0' text-anchor='middle' font-size='10'>10</text>
+<line x1='1193.4' y1='260.0' x2='1193.4' y2='264.0' stroke='#333'/>
+<text x='1193.4' y='276.0' text-anchor='middle' font-size='10'>15</text>
+<line x1='1258.7' y1='260.0' x2='1258.7' y2='264.0' stroke='#333'/>
+<text x='1258.7' y='276.0' text-anchor='middle' font-size='10'>20</text>
+<line x1='1324.0' y1='260.0' x2='1324.0' y2='264.0' stroke='#333'/>
+<text x='1324.0' y='276.0' text-anchor='middle' font-size='10'>25</text>
+<line x1='1389.3' y1='260.0' x2='1389.3' y2='264.0' stroke='#333'/>
+<text x='1389.3' y='276.0' text-anchor='middle' font-size='10'>30</text>
+<line x1='1454.6' y1='260.0' x2='1454.6' y2='264.0' stroke='#333'/>
+<text x='1454.6' y='276.0' text-anchor='middle' font-size='10'>35</text>
+<line x1='1519.9' y1='260.0' x2='1519.9' y2='264.0' stroke='#333'/>
+<text x='1519.9' y='276.0' text-anchor='middle' font-size='10'>40</text>
+<rect x='1102.0' y='30.0' width='444.0' height='230.0' fill='none' stroke='#333'/>
+<text x='1324.0' y='294.0' text-anchor='middle' font-size='11'>n</text>
+<text transform='translate(1052.0,145.0) rotate(-90)' text-anchor='middle' font-size='11'>ops (ghi + dich con tro)</text>
+<polyline points='1128.1,247.9 1180.4,219.8 1232.6,191.7 1284.8,163.9 1337.1,136.2 1389.3,108.5 1441.5,80.8 1493.8,53.1 1519.9,39.3 ' fill='none' stroke='#1f6fb2' stroke-width='1.4'/>
+<circle cx='1128.1' cy='247.9' r='3.5' fill='#1f6fb2'/>
+<circle cx='1180.4' cy='219.8' r='3.5' fill='#1f6fb2'/>
+<circle cx='1232.6' cy='191.7' r='3.5' fill='#1f6fb2'/>
+<circle cx='1284.8' cy='163.9' r='3.5' fill='#1f6fb2'/>
+<circle cx='1337.1' cy='136.2' r='3.5' fill='#1f6fb2'/>
+<circle cx='1389.3' cy='108.5' r='3.5' fill='#1f6fb2'/>
+<circle cx='1441.5' cy='80.8' r='3.5' fill='#1f6fb2'/>
+<circle cx='1493.8' cy='53.1' r='3.5' fill='#1f6fb2'/>
+<circle cx='1519.9' cy='39.3' r='3.5' fill='#1f6fb2'/>
+<polyline points='1128.1,249.5 1180.4,221.6 1232.6,193.2 1284.8,165.3 1337.1,137.4 1389.3,109.5 1441.5,81.7 1493.8,53.9 1519.9,40.0 ' fill='none' stroke='#1f6fb2' stroke-width='1.4'/>
+<rect x='1124.6' y='246.0' width='7' height='7' fill='white' stroke='#1f6fb2' stroke-width='1.4'/>
+<rect x='1176.9' y='218.1' width='7' height='7' fill='white' stroke='#1f6fb2' stroke-width='1.4'/>
+<rect x='1229.1' y='189.7' width='7' height='7' fill='white' stroke='#1f6fb2' stroke-width='1.4'/>
+<rect x='1281.3' y='161.8' width='7' height='7' fill='white' stroke='#1f6fb2' stroke-width='1.4'/>
+<rect x='1333.6' y='133.9' width='7' height='7' fill='white' stroke='#1f6fb2' stroke-width='1.4'/>
+<rect x='1385.8' y='106.0' width='7' height='7' fill='white' stroke='#1f6fb2' stroke-width='1.4'/>
+<rect x='1438.0' y='78.2' width='7' height='7' fill='white' stroke='#1f6fb2' stroke-width='1.4'/>
+<rect x='1490.3' y='50.4' width='7' height='7' fill='white' stroke='#1f6fb2' stroke-width='1.4'/>
+<rect x='1516.4' y='36.5' width='7' height='7' fill='white' stroke='#1f6fb2' stroke-width='1.4'/>
+<polyline points='1128.1,247.4 1141.2,239.1 1154.2,233.3 1167.3,225.2 1180.4,219.4 1193.4,211.2 1206.5,205.5 1219.5,197.4 1232.6,191.6 1245.6,183.5 1258.7,177.7 1271.8,169.6 1284.8,163.9 1297.9,155.8 1310.9,150.0 1324.0,141.9 1337.1,136.2 1350.1,128.1 1363.2,122.3 1376.2,114.2 1389.3,108.5 1402.4,100.4 1415.4,94.6 1428.5,86.5 1441.5,80.8 1454.6,72.7 1467.6,67.0 1480.7,58.9 1493.8,53.1 1506.8,45.0 1519.9,39.3 ' fill='none' stroke='#7f8c8d' stroke-width='1.3' stroke-dasharray='6,4'/>
+<line x1='1102.0' y1='304.0' x2='1128.0' y2='304.0' stroke='#1f6fb2' stroke-width='1.6'/>
+<circle cx='1115.0' cy='304.0' r='3.5' fill='#1f6fb2'/>
+<text x='1134.0' y='308.0' font-size='10.5'>ops MITM (ngau nhien)</text>
+<line x1='1102.0' y1='319.0' x2='1128.0' y2='319.0' stroke='#1f6fb2' stroke-width='1.6'/>
+<rect x='1111.5' y='315.5' width='7' height='7' fill='white' stroke='#1f6fb2'/>
+<text x='1134.0' y='323.0' font-size='10.5'>ops MITM (xau nhat)</text>
+<line x1='1102.0' y1='334.0' x2='1128.0' y2='334.0' stroke='#7f8c8d' stroke-width='1.6' stroke-dasharray='6,4'/>
+<text x='1134.0' y='338.0' font-size='10.5'>can 3(2^h+2^(n-h))-4</text>
+</g>
+</svg>

@@ -1,0 +1,8 @@
+Khop log y = log c + n*log b tren Serie A (n >= 14)
+nut quay lui, ngau nhien: c = 0.3355, co so b = 1.8933, R2 = 0.9984, 7 muc n
+nut quay lui, xau nhat: c = 0.3858, co so b = 1.8869, R2 = 0.9999, 7 muc n
+thoi gian quay lui, ngau nhien: c = 1.455e-07, co so b = 1.9203, R2 = 0.9979, 7 muc n
+thoi gian quay lui, xau nhat: c = 1.912e-07, co so b = 1.8927, R2 = 0.9994, 7 muc n
+ops MITM, ngau nhien: c = 5.86, co so b = 1.4152, R2 = 1.0000, 8 muc n
+thoi gian MITM, ngau nhien: c = 9.533e-06, co so b = 1.4513, R2 = 0.9883, 8 muc n
+thoi gian MITM, xau nhat: c = 8.927e-06, co so b = 1.4349, R2 = 0.9938, 8 muc n

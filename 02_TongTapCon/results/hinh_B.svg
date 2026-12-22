@@ -1,0 +1,160 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='1060.0' height='440.0' viewBox='0 0 1060.0 440.0' font-family='DejaVu Sans, Arial, sans-serif'>
+<rect width='100%' height='100%' fill='white'/>
+<text x='530.0' y='16' text-anchor='middle' font-size='14' font-weight='bold'>Serie B: n = 30 co dinh, tang S (g++ -O2, du lieu: ketqua_qlm.csv)</text>
+<g transform='translate(10,24)'>
+<text x='260.0' y='18.0' text-anchor='middle' font-size='13' font-weight='bold'>(a) So nut va so phep</text>
+<line x1='62.0' y1='260.0' x2='506.0' y2='260.0' stroke='#ddd'/>
+<text x='56.0' y='264.0' text-anchor='end' font-size='10'>1e2</text>
+<line x1='62.0' y1='231.2' x2='506.0' y2='231.2' stroke='#ddd'/>
+<text x='56.0' y='235.2' text-anchor='end' font-size='10'>1e3</text>
+<line x1='62.0' y1='202.5' x2='506.0' y2='202.5' stroke='#ddd'/>
+<text x='56.0' y='206.5' text-anchor='end' font-size='10'>1e4</text>
+<line x1='62.0' y1='173.8' x2='506.0' y2='173.8' stroke='#ddd'/>
+<text x='56.0' y='177.8' text-anchor='end' font-size='10'>1e5</text>
+<line x1='62.0' y1='145.0' x2='506.0' y2='145.0' stroke='#ddd'/>
+<text x='56.0' y='149.0' text-anchor='end' font-size='10'>1e6</text>
+<line x1='62.0' y1='116.2' x2='506.0' y2='116.2' stroke='#ddd'/>
+<text x='56.0' y='120.2' text-anchor='end' font-size='10'>1e7</text>
+<line x1='62.0' y1='87.5' x2='506.0' y2='87.5' stroke='#ddd'/>
+<text x='56.0' y='91.5' text-anchor='end' font-size='10'>1e8</text>
+<line x1='62.0' y1='58.8' x2='506.0' y2='58.8' stroke='#ddd'/>
+<text x='56.0' y='62.8' text-anchor='end' font-size='10'>1e9</text>
+<line x1='62.0' y1='30.0' x2='506.0' y2='30.0' stroke='#ddd'/>
+<text x='56.0' y='34.0' text-anchor='end' font-size='10'>1e10</text>
+<line x1='62.0' y1='260.0' x2='62.0' y2='264.0' stroke='#333'/>
+<text x='62.0' y='276.0' text-anchor='middle' font-size='10'>0.0</text>
+<line x1='117.5' y1='260.0' x2='117.5' y2='264.0' stroke='#333'/>
+<text x='117.5' y='276.0' text-anchor='middle' font-size='10'>0.1</text>
+<line x1='173.0' y1='260.0' x2='173.0' y2='264.0' stroke='#333'/>
+<text x='173.0' y='276.0' text-anchor='middle' font-size='10'>0.2</text>
+<line x1='228.5' y1='260.0' x2='228.5' y2='264.0' stroke='#333'/>
+<text x='228.5' y='276.0' text-anchor='middle' font-size='10'>0.3</text>
+<line x1='284.0' y1='260.0' x2='284.0' y2='264.0' stroke='#333'/>
+<text x='284.0' y='276.0' text-anchor='middle' font-size='10'>0.4</text>
+<line x1='339.5' y1='260.0' x2='339.5' y2='264.0' stroke='#333'/>
+<text x='339.5' y='276.0' text-anchor='middle' font-size='10'>0.5</text>
+<line x1='395.0' y1='260.0' x2='395.0' y2='264.0' stroke='#333'/>
+<text x='395.0' y='276.0' text-anchor='middle' font-size='10'>0.6</text>
+<line x1='450.5' y1='260.0' x2='450.5' y2='264.0' stroke='#333'/>
+<text x='450.5' y='276.0' text-anchor='middle' font-size='10'>0.7</text>
+<line x1='506.0' y1='260.0' x2='506.0' y2='264.0' stroke='#333'/>
+<text x='506.0' y='276.0' text-anchor='middle' font-size='10'>0.8</text>
+<rect x='62.0' y='30.0' width='444.0' height='230.0' fill='none' stroke='#333'/>
+<text x='284.0' y='294.0' text-anchor='middle' font-size='11'>S / tong cac so</text>
+<text transform='translate(12.0,145.0) rotate(-90)' text-anchor='middle' font-size='11'>so nut / ops</text>
+<polyline points='73.1,256.1 89.8,229.9 117.5,194.8 173.0,146.0 228.5,114.9 284.0,97.4 339.5,91.7 478.2,128.6 ' fill='none' stroke='#c0392b' stroke-width='1.4'/>
+<circle cx='73.1' cy='256.1' r='3.5' fill='#c0392b'/>
+<circle cx='89.8' cy='229.9' r='3.5' fill='#c0392b'/>
+<circle cx='117.5' cy='194.8' r='3.5' fill='#c0392b'/>
+<circle cx='173.0' cy='146.0' r='3.5' fill='#c0392b'/>
+<circle cx='228.5' cy='114.9' r='3.5' fill='#c0392b'/>
+<circle cx='284.0' cy='97.4' r='3.5' fill='#c0392b'/>
+<circle cx='339.5' cy='91.7' r='3.5' fill='#c0392b'/>
+<circle cx='478.2' cy='128.6' r='3.5' fill='#c0392b'/>
+<polyline points='73.1,250.7 89.8,230.7 117.5,206.2 173.0,179.2 228.5,168.4 284.0,165.6 339.5,165.3 478.2,166.5 ' fill='none' stroke='#1f6fb2' stroke-width='1.4'/>
+<circle cx='73.1' cy='250.7' r='3.5' fill='#1f6fb2'/>
+<circle cx='89.8' cy='230.7' r='3.5' fill='#1f6fb2'/>
+<circle cx='117.5' cy='206.2' r='3.5' fill='#1f6fb2'/>
+<circle cx='173.0' cy='179.2' r='3.5' fill='#1f6fb2'/>
+<circle cx='228.5' cy='168.4' r='3.5' fill='#1f6fb2'/>
+<circle cx='284.0' cy='165.6' r='3.5' fill='#1f6fb2'/>
+<circle cx='339.5' cy='165.3' r='3.5' fill='#1f6fb2'/>
+<circle cx='478.2' cy='166.5' r='3.5' fill='#1f6fb2'/>
+<polyline points='73.1,199.1 89.8,176.2 117.5,160.0 173.0,148.5 228.5,142.7 284.0,138.7 339.5,135.7 478.2,130.3 ' fill='none' stroke='#27ae60' stroke-width='1.4'/>
+<circle cx='73.1' cy='199.1' r='3.5' fill='#27ae60'/>
+<circle cx='89.8' cy='176.2' r='3.5' fill='#27ae60'/>
+<circle cx='117.5' cy='160.0' r='3.5' fill='#27ae60'/>
+<circle cx='173.0' cy='148.5' r='3.5' fill='#27ae60'/>
+<circle cx='228.5' cy='142.7' r='3.5' fill='#27ae60'/>
+<circle cx='284.0' cy='138.7' r='3.5' fill='#27ae60'/>
+<circle cx='339.5' cy='135.7' r='3.5' fill='#27ae60'/>
+<circle cx='478.2' cy='130.3' r='3.5' fill='#27ae60'/>
+<polyline points='73.1,49.2 478.2,49.2 ' fill='none' stroke='#7f8c8d' stroke-width='1.3' stroke-dasharray='6,4'/>
+<polyline points='73.1,165.3 478.2,165.3 ' fill='none' stroke='#34495e' stroke-width='1.3' stroke-dasharray='2,3'/>
+<line x1='62.0' y1='304.0' x2='88.0' y2='304.0' stroke='#c0392b' stroke-width='1.6'/>
+<circle cx='75.0' cy='304.0' r='3.5' fill='#c0392b'/>
+<text x='94.0' y='308.0' font-size='10.5'>so nut quay lui</text>
+<line x1='62.0' y1='319.0' x2='88.0' y2='319.0' stroke='#1f6fb2' stroke-width='1.6'/>
+<circle cx='75.0' cy='319.0' r='3.5' fill='#1f6fb2'/>
+<text x='94.0' y='323.0' font-size='10.5'>ops meet-in-the-middle</text>
+<line x1='62.0' y1='334.0' x2='88.0' y2='334.0' stroke='#27ae60' stroke-width='1.6'/>
+<circle cx='75.0' cy='334.0' r='3.5' fill='#27ae60'/>
+<text x='94.0' y='338.0' font-size='10.5'>ops quy hoach dong</text>
+<line x1='62.0' y1='349.0' x2='88.0' y2='349.0' stroke='#7f8c8d' stroke-width='1.6' stroke-dasharray='6,4'/>
+<text x='94.0' y='353.0' font-size='10.5'>cay day du 2^(n+1)-1</text>
+<line x1='62.0' y1='364.0' x2='88.0' y2='364.0' stroke='#34495e' stroke-width='1.6' stroke-dasharray='2,3'/>
+<text x='94.0' y='368.0' font-size='10.5'>can ops MITM</text>
+<text x='780.0' y='18.0' text-anchor='middle' font-size='13' font-weight='bold'>(b) Thoi gian</text>
+<line x1='582.0' y1='260.0' x2='1026.0' y2='260.0' stroke='#ddd'/>
+<text x='576.0' y='264.0' text-anchor='end' font-size='10'>1e-4</text>
+<line x1='582.0' y1='221.7' x2='1026.0' y2='221.7' stroke='#ddd'/>
+<text x='576.0' y='225.7' text-anchor='end' font-size='10'>1e-3</text>
+<line x1='582.0' y1='183.3' x2='1026.0' y2='183.3' stroke='#ddd'/>
+<text x='576.0' y='187.3' text-anchor='end' font-size='10'>1e-2</text>
+<line x1='582.0' y1='145.0' x2='1026.0' y2='145.0' stroke='#ddd'/>
+<text x='576.0' y='149.0' text-anchor='end' font-size='10'>1e-1</text>
+<line x1='582.0' y1='106.7' x2='1026.0' y2='106.7' stroke='#ddd'/>
+<text x='576.0' y='110.7' text-anchor='end' font-size='10'>1e0</text>
+<line x1='582.0' y1='68.3' x2='1026.0' y2='68.3' stroke='#ddd'/>
+<text x='576.0' y='72.3' text-anchor='end' font-size='10'>1e1</text>
+<line x1='582.0' y1='30.0' x2='1026.0' y2='30.0' stroke='#ddd'/>
+<text x='576.0' y='34.0' text-anchor='end' font-size='10'>1e2</text>
+<line x1='582.0' y1='260.0' x2='582.0' y2='264.0' stroke='#333'/>
+<text x='582.0' y='276.0' text-anchor='middle' font-size='10'>0.0</text>
+<line x1='637.5' y1='260.0' x2='637.5' y2='264.0' stroke='#333'/>
+<text x='637.5' y='276.0' text-anchor='middle' font-size='10'>0.1</text>
+<line x1='693.0' y1='260.0' x2='693.0' y2='264.0' stroke='#333'/>
+<text x='693.0' y='276.0' text-anchor='middle' font-size='10'>0.2</text>
+<line x1='748.5' y1='260.0' x2='748.5' y2='264.0' stroke='#333'/>
+<text x='748.5' y='276.0' text-anchor='middle' font-size='10'>0.3</text>
+<line x1='804.0' y1='260.0' x2='804.0' y2='264.0' stroke='#333'/>
+<text x='804.0' y='276.0' text-anchor='middle' font-size='10'>0.4</text>
+<line x1='859.5' y1='260.0' x2='859.5' y2='264.0' stroke='#333'/>
+<text x='859.5' y='276.0' text-anchor='middle' font-size='10'>0.5</text>
+<line x1='915.0' y1='260.0' x2='915.0' y2='264.0' stroke='#333'/>
+<text x='915.0' y='276.0' text-anchor='middle' font-size='10'>0.6</text>
+<line x1='970.5' y1='260.0' x2='970.5' y2='264.0' stroke='#333'/>
+<text x='970.5' y='276.0' text-anchor='middle' font-size='10'>0.7</text>
+<line x1='1026.0' y1='260.0' x2='1026.0' y2='264.0' stroke='#333'/>
+<text x='1026.0' y='276.0' text-anchor='middle' font-size='10'>0.8</text>
+<rect x='582.0' y='30.0' width='444.0' height='230.0' fill='none' stroke='#333'/>
+<text x='804.0' y='294.0' text-anchor='middle' font-size='11'>S / tong cac so</text>
+<text transform='translate(532.0,145.0) rotate(-90)' text-anchor='middle' font-size='11'>thoi gian (ms)</text>
+<polyline points='593.1,242.6 609.8,228.0 637.5,185.5 693.0,117.0 748.5,70.5 804.0,49.0 859.5,43.8 998.2,88.6 ' fill='none' stroke='#c0392b' stroke-width='1.4'/>
+<circle cx='593.1' cy='242.6' r='3.5' fill='#c0392b'/>
+<circle cx='609.8' cy='228.0' r='3.5' fill='#c0392b'/>
+<circle cx='637.5' cy='185.5' r='3.5' fill='#c0392b'/>
+<circle cx='693.0' cy='117.0' r='3.5' fill='#c0392b'/>
+<circle cx='748.5' cy='70.5' r='3.5' fill='#c0392b'/>
+<circle cx='804.0' cy='49.0' r='3.5' fill='#c0392b'/>
+<circle cx='859.5' cy='43.8' r='3.5' fill='#c0392b'/>
+<circle cx='998.2' cy='88.6' r='3.5' fill='#c0392b'/>
+<polyline points='593.1,223.5 609.8,208.1 637.5,181.5 693.0,131.1 748.5,111.5 804.0,107.0 859.5,106.9 998.2,110.3 ' fill='none' stroke='#1f6fb2' stroke-width='1.4'/>
+<circle cx='593.1' cy='223.5' r='3.5' fill='#1f6fb2'/>
+<circle cx='609.8' cy='208.1' r='3.5' fill='#1f6fb2'/>
+<circle cx='637.5' cy='181.5' r='3.5' fill='#1f6fb2'/>
+<circle cx='693.0' cy='131.1' r='3.5' fill='#1f6fb2'/>
+<circle cx='748.5' cy='111.5' r='3.5' fill='#1f6fb2'/>
+<circle cx='804.0' cy='107.0' r='3.5' fill='#1f6fb2'/>
+<circle cx='859.5' cy='106.9' r='3.5' fill='#1f6fb2'/>
+<circle cx='998.2' cy='110.3' r='3.5' fill='#1f6fb2'/>
+<polyline points='593.1,200.1 609.8,169.6 637.5,147.8 693.0,132.3 748.5,124.2 804.0,119.0 859.5,115.3 998.2,108.0 ' fill='none' stroke='#27ae60' stroke-width='1.4'/>
+<circle cx='593.1' cy='200.1' r='3.5' fill='#27ae60'/>
+<circle cx='609.8' cy='169.6' r='3.5' fill='#27ae60'/>
+<circle cx='637.5' cy='147.8' r='3.5' fill='#27ae60'/>
+<circle cx='693.0' cy='132.3' r='3.5' fill='#27ae60'/>
+<circle cx='748.5' cy='124.2' r='3.5' fill='#27ae60'/>
+<circle cx='804.0' cy='119.0' r='3.5' fill='#27ae60'/>
+<circle cx='859.5' cy='115.3' r='3.5' fill='#27ae60'/>
+<circle cx='998.2' cy='108.0' r='3.5' fill='#27ae60'/>
+<line x1='582.0' y1='304.0' x2='608.0' y2='304.0' stroke='#c0392b' stroke-width='1.6'/>
+<circle cx='595.0' cy='304.0' r='3.5' fill='#c0392b'/>
+<text x='614.0' y='308.0' font-size='10.5'>Quay lui cat nhanh</text>
+<line x1='582.0' y1='319.0' x2='608.0' y2='319.0' stroke='#1f6fb2' stroke-width='1.6'/>
+<circle cx='595.0' cy='319.0' r='3.5' fill='#1f6fb2'/>
+<text x='614.0' y='323.0' font-size='10.5'>Meet-in-the-middle</text>
+<line x1='582.0' y1='334.0' x2='608.0' y2='334.0' stroke='#27ae60' stroke-width='1.6'/>
+<circle cx='595.0' cy='334.0' r='3.5' fill='#27ae60'/>
+<text x='614.0' y='338.0' font-size='10.5'>Quy hoach dong</text>
+</g>
+</svg>

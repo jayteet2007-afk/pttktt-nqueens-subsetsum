@@ -1,0 +1,20 @@
+# File bien dich C++
+*.exe
+*.out
+*.o
+*.obj
+
+# File tam Python, Office, IDE, Windows
+__pycache__/
+*.pyc
+.venv/
+.vscode/
+~$*.docx
+~$*.xlsx
+Thumbs.db
+desktop.ini
+
+# Khong day video demo len GitHub
+*.mp4
+*.mkv
+*.mov
