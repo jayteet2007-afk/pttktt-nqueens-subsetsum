@@ -30,7 +30,7 @@ tong_tap_con_QL_MITM/
 - Toàn bộ giải thuật, sinh test, đo và vẽ SVG viết bằng C++17. Python chỉ dùng cho hình so sánh chung (`ve_so_sanh_chung.py`, xem README tổng).
 - Số nút, số phép toán và đáp án **không phụ thuộc máy**; số mili-giây phải đo lại trên máy ở trên.
 
-## 4. Dữ liệu thử nghiệm (`tests/`)
+## 4. Dữ liệu thử nghiệm (`tests_qlm/`)
 
 Mỗi tệp: dòng 1 là `n S`, dòng 2 là n số aᵢ. `tests/danh_sach.txt` mỗi dòng: `ten_tep serie loai muc so_lan chay_QL chay_MITM`.
 
@@ -45,18 +45,16 @@ Dữ liệu W là trường hợp xấu cho Quay lui (không cắt sớm đượ
 
 ## 5. Cách chạy (Windows, cmd hoặc PowerShell)
 
-Gõ từng lệnh, đợi xong rồi mới gõ lệnh tiếp.
+Gõ từng lệnh, đợi xong rồi mới gõ lệnh tiếp (dùng `.\` để chạy được cả trên PowerShell và cmd).
 
-```
+```powershell
 g++ -O2 -std=c++17 -Wall -Wextra quay_lui_mitm.cpp -o qlm.exe
 g++ -O2 -std=c++17 -Wall -Wextra sinh_test.cpp -o sinh_test.exe
 g++ -O2 -std=c++17 -Wall -Wextra ve_do_thi.cpp -o ve_do_thi.exe
-qlm.exe test
-qlm.exe demo
-sinh_test.exe tests
-qlm.exe bench tests/danh_sach.txt ketqua_qlm.csv
-ve_do_thi.exe ketqua_qlm.csv
-```
+.\qlm.exe test
+.\qlm.exe demo
+.\qlm.exe bench tests_qlm/danh_sach.txt ketqua_qlm.csv
+.\ve_do_thi.exe ketqua_qlm.csv
 
 - `test`: kiểm thử tự động, **phải in 0 lỗi**. `demo`: ví dụ n = 5 (a = 2, 3, 5, 7, 8; S = 10, đáp án 3).
 - `sinh_test.exe tests`: sinh lại bộ test, trùng với `tests/` đã kèm (chỉ cần khi muốn tạo lại).
