@@ -6,7 +6,7 @@ Kho lưu trữ mã nguồn, bộ dữ liệu kiểm thử và kết quả thực
 
 | Thư mục | Nội dung | Hướng dẫn chi tiết |
 | :--- | :--- | :--- |
-| `01_NQuanHau/` | Mã nguồn (`tao_du_lieu.cpp`, `chay_thuc_nghiem.cpp`, `tao_bang_tong_hop.py`, `ve_nquan_hau.py`), bộ test `tests/` và kết quả trong `result/` | [Đọc `README_nquanhau.txt`](./01_NQuanHau/README_nquanhau.txt) |
+| `01_NQuanHau/` | Mã nguồn (`tao_du_lieu.cpp`, `chay_thuc_nghiem.cpp`, `tao_bang_tong_hop.py`, `ve_nquan_hau.py`), bộ test `tests/` và kết quả trong `result/` | [Đọc `README_nquanhau.txt`](./01_NQuanHau/readme_b_test_n_qu_n_h_u.md) |
 | `02_TongTapCon/` | Mã nguồn (`sinh_test.cpp`, `quay_lui_mitm.cpp`, `ve_do_thi.cpp`), bộ test `tests_qlm/` và kết quả trong `result/` | [Đọc `README_tong_tap_con_QL_MITM.md`](./02_TongTapCon/README_tong_tap_con_QL_MITM.md) |
 | `bieu_do_chung/` | Script `ve_so_sanh_chung.py` và 2 biểu đồ PNG so sánh tổng hợp | Xem lệnh chạy ở Mục 3 |
 
