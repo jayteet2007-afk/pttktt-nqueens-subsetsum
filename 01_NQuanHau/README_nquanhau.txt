@@ -65,7 +65,7 @@ g++ -O2 -std=c++17 -Wall -Wextra chay_thuc_nghiem.cpp -o chay_thuc_nghiem.exe
 ### Bước 2: Sinh dữ liệu test
 
 ```powershell
-tao_du_lieu.exe
+.\tao_du_lieu.exe
 ```
 
 Lệnh này tạo thư mục `tests/` gồm 19 tệp.
@@ -73,7 +73,7 @@ Lệnh này tạo thư mục `tests/` gồm 19 tệp.
 ### Bước 3: Chạy thực nghiệm và đo thời gian
 
 ```powershell
-chay_thuc_nghiem.exe
+.\chay_thuc_nghiem.exe
 ```
 
 - Quá trình chạy mất khoảng **5–10 phút**; **không sử dụng máy** trong lúc đo để tránh nhiễu thời gian.
@@ -91,7 +91,7 @@ pip install matplotlib numpy pandas
 Chạy script vẽ hình:
 
 ```powershell
-python ve_hinh_cau_hinh.py
+python ve_nquan_hau.py
 ```
 
 - Đầu ra: `hinh_2_4_vet_can.png`, `hinh_2_7_las_vegas_xac_suat.png`, và `bang_las_vegas_p_hat.csv`.
@@ -163,7 +163,3 @@ python tao_bang_tong_hop.py
 - Luôn biên dịch với `-O2`, đóng các chương trình nặng, cắm sạc và chọn chế độ hiệu năng cao khi đo.
 - Chỉ dùng số liệu từ **cùng một lần chạy** trên cùng một máy cho tất cả bảng và hình.
 - Nêu rõ sự khác biệt trong định nghĩa `ops` giữa Quay lui mảng và Bitmask khi phân tích so sánh.
-4. Ghi ra đúng tên ketqua_thuc_nghiem.csv (bản cũ ghi ketqua_thuc_nghiem_hoan_thien.csv nhưng CSV bạn gửi tên khác và thiếu cột bo_nho_bytes -> là bản chạy cũ).
-5. Sửa thông báo lỗi nhắc nhầm tên tao_du_lieu_2.cpp.
-KHÔNG CẦN SỬA (đã đúng): công thức vét cạn n!*C(n,2) và số nút; quay lui; bitmask; OEIS A000170; danh sách n = 8,12,16,20,30,50,100,200,1000.
-LƯU Ý BÁO CÁO: ops của quay lui mảng đếm n phép/nút, ops của bitmask đếm số lần đặt hậu -> hai cột không so sánh trực tiếp được, phải nêu rõ.
